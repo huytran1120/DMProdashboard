@@ -1,0 +1,15 @@
+import { cn } from "@/lib/utils";
+import type * as React from "react";
+import { Card } from "@/components/ui/card";
+
+export function DashboardCard({
+    className,
+    ...props
+}: React.ComponentProps<typeof Card>) {
+    return (
+        <Card
+            className={cn("rounded-xl bg-background shadow-sm border border-border/70 h-full", className)}
+            {...props}
+        />
+    );
+}
